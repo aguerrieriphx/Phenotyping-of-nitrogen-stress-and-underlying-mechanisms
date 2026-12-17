@@ -1,4 +1,4 @@
-# Power Analysis for Digital Biomass, NDVI, and NPCI Phenotyping
+# Power Analysis for Digital Biomass, NDVI, and PSRI Phenotyping
 
 This repository contains the official dataset and R code used for the power analysis presented in our paper: **"Efficient and accurate quantification of the effects of nitrogen stress on spectral and morphological traits, and their coordination with photosynthetic traits for underlying mechanisms in maize"**. 
 
